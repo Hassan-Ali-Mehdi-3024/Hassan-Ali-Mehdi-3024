@@ -1,49 +1,18 @@
 # Hassan Ali Mehdi
 
-**AI Engineer at Codantrix Labs.** I build agentic AI systems for teams that need the thing actually shipped, not another strategy deck.
+AI engineer in Lahore, Pakistan. AI Systems Engineer at [Product Faculty](https://www.productfaculty.com) and founder of [Codantrix Labs](https://labs.codantrix.com), where I build and publish my own AI projects. Coding since 2019.
 
-[hassanalimehdi.dev](https://hassanalimehdi.dev) · [LinkedIn](https://linkedin.com/in/hassan-ali-mehdi) · hello@hassanalimehdi.dev · Lahore, Pakistan
+### Built and public
 
----
+- **[Pakistani Banknote Reader](https://github.com/Hassan-Ali-Mehdi-3024/boltanote)**: point a phone at a Pakistani banknote and it says the value out loud in Urdu or English, offline. Made for blind users. 92.1% accurate on other people's photos. [Live app](https://boltanote.vercel.app) · [4-minute film](https://youtu.be/P0O-qhMldGI)
+- **[Quiet Assistant](https://github.com/Hassan-Ali-Mehdi-3024/quiet-assistant)**: the backend of my personal assistant for tasks and money. Claude writes to it over MCP; apps read it over HTTP. FastAPI, PostgreSQL and a scheduler for reminders.
 
-## What I build
+### Research
 
-- Multi-agent orchestration & end-to-end agentic workflows
-- RAG systems with hierarchical retrieval
-- AI-integrated automation for ops, sales, and content pipelines
-- Fine-tuning & open-weight model deployment
+Co-author of five 2026 journal papers on IoT security, anomaly detection, explainable machine learning and sales forecasting. [Google Scholar](https://scholar.google.com/citations?user=Ht7rA5kAAAAJ) · [ORCID](https://orcid.org/0009-0004-2319-1994)
 
-## Things I've shipped
+### Works with
 
-**RentCentral** — Multi-agent copilot for US real estate agents. Zillow and platform integrations driving the full deal cycle: offering, negotiation, appointment-setting, follow-up. Effectively a multi-agent dealmaker before "agent" meant what it means now.
+Python (FastAPI), TypeScript and Next.js, PostgreSQL, LLM APIs, RAG, evals, Docker.
 
-**Luxe Maintenance Corp** — End-to-end ops system for a field-services company. AI handled scraping, lead qualification, estimating, technician assignment, and invoicing. Client portals for tracking, billing, and job history.
-
-**AutoRecAI** — AI-integrated web scraper for the UK market. NHS data, LinkedIn profiles, general site extraction — feeding structured intelligence into downstream sales workflows.
-
-**Beam & Bricks** — Full-stack construction platform. Project tracking, client progress dashboards, inventory in/out, investor portals showing live percentages and returns.
-
-**Turbo-Learn** — Educational product that turns any uploaded document into quizzes, flashcards, and a chat tutor. Gemini API under the hood.
-
-**GraspEdge** *(in progress)* — Agentic visual teaching platform. The next chapter for Codantrix.
-
-## Stack
-
-**Languages** — Python, JavaScript / TypeScript
-**Frontend** — React, Next.js, React Native, Tailwind
-**Backend** — Node.js, Next.js (API routes), Python
-**AI** — LLM APIs (OpenAI, Anthropic, Gemini), OpenAI Agent SDK, LangChain, Ollama, RAG, n8n
-**Data** — PostgreSQL, vector databases
-**Deploy** — Vercel, Render, Docker
-
-## Where the work lives
-
-- **Portfolio** — [hassanalimehdi.dev](https://hassanalimehdi.dev)
-- **LinkedIn** — [linkedin.com/in/hassan-ali-mehdi](https://linkedin.com/in/hassan-ali-mehdi)
-- **Email** — hello@hassanalimehdi.dev
-
----
-
-> Architecture, system design, and decisions are where I spend my hours. AI is the implementation layer. The output is full systems, not prototypes that die in a Jupyter notebook.
-
-*Six years coding. Open to AI engineering and full-stack roles where shipped beats shiny.*
+[hassanalimehdi.com](https://hassanalimehdi.com/about/) · [LinkedIn](https://www.linkedin.com/in/hassan-ali-mehdi)
