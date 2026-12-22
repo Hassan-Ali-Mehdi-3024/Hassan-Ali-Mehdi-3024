@@ -1,6 +1,12 @@
+<img src="assets/banner.png" alt="Building the AI lab I always wanted to exist. Founder, Codantrix Labs; AI systems engineer. hassanalimehdi.com" width="100%">
+
 # Hassan Ali Mehdi
 
-AI engineer in Lahore, Pakistan. AI Systems Engineer at [Product Faculty](https://www.productfaculty.com) and founder of [Codantrix Labs](https://labs.codantrix.com), where I build and publish my own AI projects. Building software since 2019.
+Founder of [Codantrix Labs](https://labs.codantrix.com), the AI lab where I build and publish my own projects. AI Systems Engineer at [Product Faculty](https://www.productfaculty.com). In Lahore, building software since 2019.
+
+### Building now
+
+- **My personal operating system.** It takes in my WhatsApp, mail, calendar and code, remembers what matters, and does the work until a decision really needs me. In the making since May 2026. [First look](https://x.com/HassanAliMehdi3/status/2135481846788210937)
 
 ### Built and public
 
@@ -15,4 +21,4 @@ Co-author of five 2026 journal papers on IoT security, anomaly detection, explai
 
 Python (FastAPI), TypeScript and Next.js, PostgreSQL, LLM APIs, RAG, evals, Docker.
 
-[hassanalimehdi.com](https://hassanalimehdi.com/about/) · [LinkedIn](https://www.linkedin.com/in/hassan-ali-mehdi)
+[hassanalimehdi.com](https://hassanalimehdi.com/about/) · [LinkedIn](https://www.linkedin.com/in/hassan-ali-mehdi) · [X](https://x.com/HassanAliMehdi3)
